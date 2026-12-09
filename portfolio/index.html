@@ -1,35 +1,350 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Mayuri Jalvi | HCI Aspirant</title>
-  <link rel="stylesheet" href="style.css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mayuri Jalvi's portfolio - Computer Science student interested in Data Analytics, AI Automation and Web Development.">
+    <title>Mayuri Jalvi | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="wrapper">
+<header class="header">
+    <nav class="navbar">
+        <a href="#home" class="logo">MJ<span>.</span></a>
 
-  <!-- Top Bar -->
-  <nav class="top-bar">
-    <span class="email">mayurijalvi08@gmail.com</span>
-    <div class="links">
-      <a href="intro.html">Home</a>
-      <a href="aboutme.html">About</a>
-      <a href="skills.html">Skills</a>
+        <div class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME -->
+    <section id="home" class="section hero">
+        <div class="hero-content">
+            <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Mayuri Jalvi</span></h1>
+
+            <h2>Computer Science Student & Tech Enthusiast</h2>
+
+            <p class="hero-description">
+                I enjoy exploring technology, creating digital experiences
+                and turning ideas into practical solutions. My interests
+                include Data Analytics, AI Automation and Web Development.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">Explore My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="decor-circle circle-one"></div>
+            <div class="decor-circle circle-two"></div>
+
+            <div class="initial-card">
+                <span>MJ</span>
+                <p>Learning • Creating • Growing</p>
+            </div>
+
+            <span class="floating-star star-one">✦</span>
+            <span class="floating-star star-two">✧</span>
+            <span class="floating-star star-three">✦</span>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+        <div class="section-heading">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-label">
+                <span class="about-number">01</span>
+                <p>A little introduction</p>
+            </div>
+
+            <div class="about-text">
+                <h3>Curious mind. Creative thinking. Continuous learning.</h3>
+
+                <p>
+                    I'm a B.Sc. Computer Science student with an interest
+                    in technology and digital innovation. I enjoy learning
+                    new tools, experimenting with ideas and developing
+                    my technical and problem-solving abilities.
+                </p>
+
+                <p>
+                    I'm particularly interested in Data Analytics,
+                    AI Automation and Web Development. I also enjoy
+                    combining creativity with technology to build
+                    useful and visually appealing digital experiences.
+                </p>
+
+                <p>
+                    As a fresher, I'm focused on strengthening my skills,
+                    gaining practical experience and exploring opportunities
+                    to grow in the technology field.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT I WORK WITH</p>
+            <h2>My <span>Skills</span></h2>
+            <p class="section-description">
+                Technologies and areas I have explored and worked with.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+
+            <article class="skill-card">
+                <div class="skill-icon">⌨</div>
+                <h3>Programming</h3>
+                <p>Python, JavaScript, PHP, TypeScript</p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">◈</div>
+                <h3>Web Development</h3>
+                <p>HTML, CSS, JavaScript</p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">▤</div>
+                <h3>Database</h3>
+                <p>SQL, SQLite</p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">⌘</div>
+                <h3>Tools & Automation</h3>
+                <p>GitHub, n8n, Flask</p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">◉</div>
+                <h3>Areas of Interest</h3>
+                <p>Data Analytics, AI Automation, Web Development</p>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">✧</div>
+                <h3>Other Skills</h3>
+                <p>Creative thinking, problem-solving and design interests</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+        <div class="section-heading">
+            <p class="eyebrow">MY WORK</p>
+            <h2>My <span>Projects</span></h2>
+            <p class="section-description">
+                Projects that reflect my creativity, learning and interest in technology.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- FUZZYPETALS PROJECT -->
+            <a href="https://fuzzypetals.netlify.app/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-card">
+
+                <div class="project-image fuzzy-image">
+                    <span class="project-symbol">✿</span>
+                    <h3>FuzzyPetals</h3>
+                    <p>Handmade with love</p>
+                </div>
+
+                <div class="project-info">
+                    <span class="project-tag">WEB DEVELOPMENT</span>
+
+                    <h3>FuzzyPetals</h3>
+
+                    <p>
+                        A website created for a handmade crafts brand,
+                        showcasing flower frames, fuzzy keychains and
+                        handmade bouquets.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Website</span>
+                        <span>Product Catalogue</span>
+                        <span>Responsive Design</span>
+                    </div>
+
+                    <span class="project-link">View GitHub Project ↗</span>
+                </div>
+            </a>
+
+            <!-- LOCALLENS PROJECT -->
+            <a href="locallens.html" class="project-card">
+
+                <div class="project-image locallens-image">
+                    <span class="project-symbol">⌖</span>
+                    <h3>LocalLens</h3>
+                    <p>Discover your neighbourhood</p>
+                </div>
+
+                <div class="project-info">
+                    <span class="project-tag">MOBILE APP CONCEPT</span>
+
+                    <h3>LocalLens</h3>
+
+                    <p>
+                        A hyperlocal smart discovery platform designed
+                        to help users find nearby essential services,
+                        local food spots and medical facilities.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Flutter</span>
+                        <span>Map-based Discovery</span>
+                    </div>
+
+                    <span class="project-link">View Project Details ↗</span>
+                    <span class="project-status">In Development</span>
+                </div>
+            </a>
+
+
+<!-- CYBERSAFE PROJECT -->
+<a href="https://cybersafety-awareness.netlify.app/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="project-card">
+
+    <div class="project-image cybersafe-image">
+        <span class="project-symbol">🛡</span>
+        <h3>CyberSafe</h3>
+        <p>Stay Safe in the Digital World</p>
     </div>
-  </nav>
 
-  <!-- Hero -->
-  <section class="hero">
-    <h1>Hi, I’m Mayuri Jalvi</h1>
-    <p class="subtitle">
-      Human–Computer Interaction (HCI) Research Aspirant
-    </p>
-    <a href="aboutme.html" class="btn">Know More ↗</a>
-  </section>
+    <div class="project-info">
+        <span class="project-tag">CYBERSECURITY AWARENESS</span>
 
-</div>
+        <h3>CyberSafety Awareness Website</h3>
+
+        <p>
+            An educational website designed to promote cybersecurity
+            awareness and help users understand online threats,
+            phishing, scams and safe digital practices.
+        </p>
+
+        <div class="project-tech">
+            <span>Web Development</span>
+            <span>Cybersecurity</span>
+            <span>Interactive Learning</span>
+        </div>
+
+        <span class="project-link">Visit Live Website ↗</span>
+    </div>
+</a>
+
+
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section education-section">
+        <div class="section-heading">
+            <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+            <h2>My <span>Education</span></h2>
+        </div>
+
+        <div class="education-card">
+            <div class="education-year">CURRENTLY PURSUING</div>
+
+            <div>
+                <h3>Bachelor of Science in Computer Science</h3>
+
+                <p class="college-name">
+                    Prahladrai Dalmia Lions College of Commerce & Economics
+                </p>
+
+                <p>University of Mumbai</p>
+
+                <span class="education-status">Second Year</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <div class="section-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Get In <span>Touch</span></h2>
+
+            <p class="section-description">
+                Interested in connecting, collaborating or sharing ideas?
+                Feel free to reach out.
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Have an idea or opportunity?</h3>
+            <p>I'd love to hear from you.</p>
+
+            <div class="contact-links">
+                <a href="mailto:your.email@example.com"
+                   class="btn primary-btn">
+                    Email Me ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/mayuri-jalvi-a90361315/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn secondary-btn">
+                    LinkedIn ↗
+                </a>
+
+                <a href="https://github.com/mayurijalvi08-hue"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn secondary-btn">
+                    GitHub ↗
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <a href="#home" class="logo">MJ<span>.</span></a>
+    <p>Designed with creativity and curiosity.</p>
+    <p>© 2026 Mayuri Jalvi. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
