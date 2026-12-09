@@ -1,75 +1,55 @@
-# 🌐 Mayuri Jalvi – Portfolio Website
+# 🌸 Mayuri Jalvi | Personal Portfolio
 
-This is my personal portfolio website created as a **Computer Science student** with a strong interest in  
-**Human–Computer Interaction (HCI), UI/UX, and user-centered design**.
+Welcome to my personal portfolio repository!
 
-The website is designed to be clean, minimal, and focused on how users interact with content.
+I'm **Mayuri Jalvi**, a B.Sc. Computer Science student passionate about web development, data analytics, and AI-driven automation.
 
----
+This portfolio showcases my technical skills, academic background, projects, and learning journey.
 
-## 🧠 Purpose of This Project
+## 👩‍💻 About Me
 
-- To present my **introduction, interests, and skills**
-- To practice **user-focused design**
-- To build a simple and clear web presence as a student
-- To learn GitHub and project hosting
+- 🎓 B.Sc. Computer Science Student
+- 💻 Interested in Web Development
+- 📊 Exploring Data Analytics
+- 🤖 Interested in AI & Automation
+- 🌱 Continuously learning and building practical projects
 
----
+## 🛠️ Technologies & Tools
 
-## 🖥️ Website Structure
+- **Programming:** Python, JavaScript, PHP, TypeScript
+- **Web Development:** HTML, CSS, JavaScript
+- **Database:** SQL, SQLite
+- **Tools:** Git, GitHub, VS Code, n8n
 
-The portfolio is divided into **3 sections/pages**:
+## 🚀 Featured Projects
 
-1. **Intro**
-   - Name and role
-   - Clear first impression
-   - “Know More” button for navigation
+### 1. FuzzyPetals
+A digital showcase for handmade crafts, including fuzzy keychains, flower frames, and handmade bouquets.
 
-2. **About Me**
-   - My background as a Computer Science student
-   - Interest in Human–Computer Interaction (HCI)
-   - Focus on design + technology
+- [Live Website](ADD_FUZZYPETALS_NETLIFY_URL)
+- [GitHub Repository](https://github.com/mayurijalvi08-hue/fuzzypetals)
 
-3. **Skills**
-   - UX & UI Design
-   - Web & Mobile Applications (basic level)
-   - Design & Creative thinking
-   - Development (student-level understanding)
+### 2. Cyber Safety Awareness Website
+An educational website promoting cybersecurity awareness and safe digital practices.
 
----
+- [Live Website](https://cybersafety-awareness.netlify.app/)
 
-## 🎨 Design Approach
+### 3. LocalLens
+A hyperlocal smart discovery platform concept designed to help people discover essential local services.
 
-- Dark theme with soft gradients
-- Focus on readability and visual balance
-- Simple layout to reduce cognitive load
-- Inspired by modern portfolio designs
+- **Status:** In Development
 
----
+## 🎓 Education
 
-## 🛠️ Technologies Used
+**B.Sc. Computer Science**  
+Prahladrai Dalmia Lions College of Commerce & Economics  
+University of Mumbai
 
-- HTML
-- CSS
-- Git & GitHub
+## 📫 Connect With Me
+
+- **GitHub:** [mayurijalvi08-hue](https://github.com/mayurijalvi08-hue)
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/mayuri-jalvi-a90361315/)
 
 ---
 
-## 🌱 Current Status
-
-This is a **learning project**.  
-I am continuously improving my skills and updating this portfolio as I grow.
-
----
-
-## 🔗 Live Website
-
-👉 https://mayurijalvi08-hue.github.io/project/
-
----
-
-## 🙋‍♀️ About Me
-
-I am a **Computer Science student** aspiring to work in  
-**Human–Computer Interaction (HCI) research**, where technology meets human behavior.
-
+⭐ Thank you for visiting my portfolio repository!
